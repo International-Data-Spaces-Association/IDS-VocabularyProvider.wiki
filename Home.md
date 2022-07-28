@@ -205,7 +205,7 @@ Header:
 "ids:tokenValue" : "{{dat}}"
 },
 "ids:requestedElement":{
-"@id": "https://ids.vocabulary.provider/annotate/Bonn%20University%20is%20a%20good%20university"
+"@id": "http://purl.org/db/nosql#Cypher"
 }
 }
 
