@@ -28,7 +28,9 @@ It scraps targets in internal of 5sec but can be configured according to our nee
 
 
 
-Grafana is responsible for visualizing data sources via graphs or chat. The metrics displayed in Grafana comes from a data source (Prometheus in our case) below. Both Prometheus and Grafana are running through docker containers. Once metrics are available in Grafana we want to view them in Grafana and for this Dashboard has to be configured. We imported a prebuilt NodeJS dashboard [12230](https://grafana.com/grafana/dashboards/12230) from grafana dashboards website. It monitors Monitor metrics for node.js and express router status.
+Grafana is responsible for visualizing data sources via graphs or chat. The metrics displayed in Grafana comes from a data source (Prometheus in our case) below. Both Prometheus and Grafana are running through docker containers. Once metrics are available in Grafana we want to view them in Grafana and for this Dashboard has to be configured. You can import the prebuilt NodeJS dashboard[12230](https://grafana.com/grafana/dashboards/12230) in Grafana from this folder (/docker/grafana/NodeJS-Dashboard.json) 
+It monitors Monitor metrics for node.js and express router status and total IDS-descriptionRequest messages sent to VocabularyProvider.
+
 
 1.2       Interaction With IDS Vocabulary Provider
 
