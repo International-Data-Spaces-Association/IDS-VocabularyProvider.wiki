@@ -42,7 +42,7 @@ This message allows a connector to call the  IDS Vocabulary Provider and obtain
 
 #URL to call: SERVER-URL:8080\api\ids\data
 
-URL to call : SERVER-URL/infrastructure
+URL to call : **SERVER-URL/infrastructure**
 
 1.2.2      DescriptionResponseMessage
 
@@ -54,7 +54,7 @@ This message allows an IDS connector to send SPARQL queries directly to the  ID
 
 URL call: SERVER-URL:8080\api\ids\data
 
-URL call: SERVER-URL:8080/infrastructure
+URL call: **SERVER-URL:8080/infrastructure**
 
 As mentioned, the header contains the content of the message. This message contains a series of fields defined by the IDS reference architecture, which will vary depending on the type of message. The specific fields are the type of message, context, token, and information model used. 
 
@@ -207,7 +207,7 @@ Header:
 "ids:tokenValue" : "{{dat}}"
 },
 "ids:requestedElement":{
-"@id": "http://purl.org/db/nosql#Cypher"
+"@id": "http://w3id.org/mds#DataCategory"
 }
 }
 
@@ -353,4 +353,4 @@ Reference 
 
 [7] https://github.com/vocol/vocol
 
-[8} https://www.vocoreg.com/
+[8] https://www.vocoreg.com/
